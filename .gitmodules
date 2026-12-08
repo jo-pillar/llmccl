@@ -1,0 +1,3 @@
+[submodule "syccl"]
+	path = syccl
+	url = https://github.com/aliyun/symccl.git

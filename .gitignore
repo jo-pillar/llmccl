@@ -1,0 +1,24 @@
+**/result/*
+*.pyc
+__pycache__/
+**/target/
+.venv/
+/.artifact-tools/
+
+# Local configuration and credentials. Keep shareable examples visible.
+.env
+.env.*
+!.env.example
+env.toml
+agent/env.toml
+agent/.runlogs/
+agent/outputs/
+
+experiments/*
+syccl-sketch-search/experiments/*
+
+# Generated experiment bundles, collected results, and local credentials.
+runs/
+results/
+scripts/repro/repro.env
+/artifact/submission/
